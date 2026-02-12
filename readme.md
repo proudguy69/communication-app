@@ -1,0 +1,2 @@
+This is the base of a client, that will have its backend in python, to be similar to discord with enhanced security like E2EE
+This is the very first prototype. I was able to get mac and my desktop to communicate running the same client
